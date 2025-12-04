@@ -7,7 +7,10 @@ async function bootstrap() {
     bodyParser: false,
   });
   app.enableCors({
-    origin: 'http://localhost:3001', // frontend URL
+    origin: [
+      'http://localhost:3001',
+      'https://d3-test-project-next.vercel.app',
+    ], // frontend URL
     credentials: true, // allow cookies/auth headers
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS', 'PATCH'],
     allowedHeaders: ['Content-Type', 'Authorization'],
